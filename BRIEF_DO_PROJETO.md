@@ -27,4 +27,6 @@ Transformar a descoberta de modelos em uma experiência visual acessível no cel
 ## Mensagem de proposta — para Luis enviar
 Oi! Preparei uma prévia de como a Cortinas PB poderia apresentar as cortinas e persianas em um site próprio. A ideia é organizar as referências por modelo, mostrar fotos dos ambientes e facilitar para a pessoa entender o que pode combinar com a janela dela, antes de chamar vocês no WhatsApp. Também deixei o caminho para consultar a localização e conversar sobre uma visita em casa. Dá uma olhada na prévia e na prancha; depois me fala se essa direção combina com a loja. As fotos são referências do perfil público e a gente confirma com vocês o que pode entrar na versão final.
 
+Link da vitrine para incluir na mensagem: https://oluisvi.github.io/cortinas-pb-conceito/ . Anexar a prancha PNG inline, sem enviar um link para a imagem.
+
 **Status:** mensagem e prancha preparadas para envio manual pelo Luis. Nenhum contato foi enviado por este trabalho.
